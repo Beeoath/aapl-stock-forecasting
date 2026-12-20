@@ -1,0 +1,5 @@
+{
+  "name": "AAPL Forecasting",
+  "description": "Peramalan harga penutupan bulanan saham Apple menggunakan Holt-Winters (triple exponential smoothing).",
+  "requestFramePermissions": []
+}
