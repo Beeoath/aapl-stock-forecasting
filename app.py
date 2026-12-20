@@ -105,5 +105,4 @@ with tab3:
     ax.grid(alpha=0.3)
     st.pyplot(fig)
 
-st.caption("Dibuat dengan Python, pandas, statsmodels, dan Streamlit.")
-app
+
