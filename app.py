@@ -51,14 +51,20 @@ html, body, [class*="css"], .stApp {{
   background-color: var(--bg);
 }}
 
-.block-container {{
-  padding-top: 2rem;
+header[data-testid="stHeader"] {{
+  background-color: var(--bg);
+}}
+
+.block-container,
+[data-testid="stMainBlockContainer"] {{
+  padding-top: 4.5rem !important;
   padding-bottom: 2.5rem;
   max-width: 1120px;
 }}
 
 /* Header */
 .app-header {{
+  padding-top: 0.25rem;
   padding-bottom: 1.25rem;
   margin-bottom: 1.5rem;
   border-bottom: 1px solid var(--border);
@@ -66,10 +72,11 @@ html, body, [class*="css"], .stApp {{
 
 .app-path {{
   font-size: 0.72rem;
+  line-height: 1.4;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted);
-  margin-bottom: 0.5rem;
+  margin: 0 0 0.5rem;
 }}
 
 .app-path .slash {{
@@ -341,8 +348,9 @@ div[data-testid="stDataFrame"] {{
 
 /* Responsive */
 @media (max-width: 900px) {{
-  .block-container {{
-    padding-top: 1.25rem;
+  .block-container,
+  [data-testid="stMainBlockContainer"] {{
+    padding-top: 4.5rem !important;
     padding-left: 1rem;
     padding-right: 1rem;
   }}
