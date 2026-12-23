@@ -787,8 +787,7 @@ st.markdown(
 <div class="app-footer">
   <div>Dibuat dengan Python, pandas, statsmodels, Plotly, dan Streamlit.</div>
   <div class="footer-links">
-    <a href="https://github.com/username/aapl-stock-forecasting" target="_blank" rel="noopener noreferrer">GitHub</a>
-    <a href="https://linkedin.com/in/username" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://github.com/Beeoath/aapl-stock-forecasting" target="_blank" rel="noopener noreferrer">GitHub</a>
   </div>
 </div>
 """,
